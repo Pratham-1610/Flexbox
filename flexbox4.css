@@ -264,8 +264,10 @@ table {
     padding: 12.5px 0px 12.5px 15px;
 }
 
-.leftsidebar h2 {
+.leftsidebarh2 {
     color: #475569;
+    font-family: Inter;
+    font-size: 14px;
 }
 
 .maindashboard {
