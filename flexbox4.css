@@ -306,7 +306,7 @@ table {
 .whiteboxes{
     display: flex;
     flex-direction: row;
-    gap: 30px;
+    gap: 15px;
     padding: 5.36px 0px;
     justify-content: space-between;
 }
@@ -352,7 +352,7 @@ table {
 .whiteboxdiv1 p {
     font-family: Inter;
     font-weight: 600;
-    font-size: 14.74px;
+    font-size: 12px;
     letter-spacing: 0.73px;
     color: #64748B;
 }
