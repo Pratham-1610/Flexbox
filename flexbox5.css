@@ -105,6 +105,8 @@ section {
 
 body {
     line-height: 1;
+    margin: 16px;
+
 }
 
 ol,
@@ -133,13 +135,15 @@ table {
 .gallery {
     display: flex;
     gap: 16px;
-    align-content: space-between;
-    margin: 16px;
+    flex-wrap: wrap;
 }
 
 .gallery-item {
-    min-width: 160px;
-    height: 200px;
-    flex-grow: 1;
-    background-color: #2d2828;
+    height: 250px;
+    flex: 1 1 160px;
+}
+
+.gallery-item img{
+    width: 100%;
+    height: 100%;
 }
